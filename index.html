@@ -204,7 +204,7 @@ const engine = new Engine(GODOT_CONFIG);
 		}
 	} else {
 		setStatusMode('progress');
-		const partes=[["reino-087b689c15062eea.bin", 12582912], ["reino-33ad2b6c9b01a48e.bin", 12582912], ["reino-d87f7b7ccd078f4b.bin", 12582912], ["reino-01eb02d7939a86b6.bin", 12582912], ["reino-2b9424433b662988.bin", 12582912], ["reino-3f8a6d21806812ad.bin", 12582912], ["reino-90474b58163e10bc.bin", 12582912], ["reino-da53c4103d3adc57.bin", 12582912], ["reino-8382fed20cf3318f.bin", 12582912], ["reino-59b89c1ce671f1ec.bin", 12582912], ["reino-bc4d0eedbeef9437.bin", 12582912], ["reino-733602e11140e941.bin", 12582912], ["reino-9b8e228682c06cc6.bin", 6137772]];
+		const partes=[["reino-3b85e146be2a7a1c.bin", 12582912], ["reino-33ad2b6c9b01a48e.bin", 12582912], ["reino-d87f7b7ccd078f4b.bin", 12582912], ["reino-01eb02d7939a86b6.bin", 12582912], ["reino-2b9424433b662988.bin", 12582912], ["reino-3f8a6d21806812ad.bin", 12582912], ["reino-90474b58163e10bc.bin", 12582912], ["reino-da53c4103d3adc57.bin", 12582912], ["reino-8382fed20cf3318f.bin", 12582912], ["reino-59b89c1ce671f1ec.bin", 12582912], ["reino-bc4d0eedbeef9437.bin", 12582912], ["reino-733602e11140e941.bin", 12582912], ["reino-9a62c06b45c1b861.bin", 8641100]];
 		async function abrir() {
 			const total=partes.reduce((n,p)=>n+p[1],0);
 			const datos=new Uint8Array(total);
